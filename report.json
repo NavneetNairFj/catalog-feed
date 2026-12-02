@@ -1,11 +1,11 @@
 {
   "pages_checked": 742,
   "products": 411,
-  "rows": 505,
+  "rows": 497,
   "kinds": {
     "grouped": 1,
-    "unknown": 198,
-    "bundle": 210,
+    "unknown": 199,
+    "bundle": 209,
     "simple": 2
   },
   "issues": {},
@@ -164,6 +164,7 @@
     "https://www.lostgolfballs.com.au/taylormade-tp5-12-r.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-50-ref.html",
     "https://www.lostgolfballs.com.au/taylormade-burner-yellow-50.html",
+    "https://www.lostgolfballs.com.au/titleist-avx-yellow.html",
     "https://www.lostgolfballs.com.au/titleist-prov1-2020.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1x-2020.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1-yellow.html",
@@ -210,5 +211,5 @@
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html"
   ],
-  "generated": "2026-12-01T10:35:47Z"
+  "generated": "2026-12-02T17:24:14Z"
 }
