@@ -1,11 +1,11 @@
 {
   "pages_checked": 742,
   "products": 411,
-  "rows": 497,
+  "rows": 502,
   "kinds": {
     "grouped": 1,
-    "unknown": 199,
-    "bundle": 209,
+    "unknown": 200,
+    "bundle": 208,
     "simple": 2
   },
   "issues": {},
@@ -198,8 +198,8 @@
     "https://www.lostgolfballs.com.au/bridgestone-e12-soft-50.html",
     "https://www.lostgolfballs.com.au/bridgestone-e12-soft-multicolour-50.html",
     "https://www.lostgolfballs.com.au/taylormade-tp5-12-pix-pen.html",
-    "https://www.lostgolfballs.com.au/taylormade-tp5x-pix-pen.html",
     "https://www.lostgolfballs.com.au/taylormade-tp5-12-yellow-pen.html",
+    "https://www.lostgolfballs.com.au/taylormade-tour-response-stripe.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-rx-ref.html",
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-yellow-practice.html",
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-triple-track-yellow-50.html",
@@ -208,8 +208,9 @@
     "https://www.lostgolfballs.com.au/srixon-q-star-tour-pen-50.html",
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-xs-yellow.html",
+    "https://www.lostgolfballs.com.au/bridgestone-b-x-yellow.html",
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html"
   ],
-  "generated": "2026-12-02T17:24:14Z"
+  "generated": "2026-12-03T21:46:25Z"
 }
