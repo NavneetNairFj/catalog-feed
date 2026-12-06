@@ -1,11 +1,11 @@
 {
   "pages_checked": 742,
   "products": 411,
-  "rows": 506,
+  "rows": 504,
   "kinds": {
     "grouped": 1,
-    "unknown": 202,
-    "bundle": 206,
+    "unknown": 203,
+    "bundle": 205,
     "simple": 2
   },
   "issues": {},
@@ -206,6 +206,7 @@
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-yellow-practice.html",
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-triple-track-yellow-50.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-diamond-50.html",
+    "https://www.lostgolfballs.com.au/srixon-q-star-tour-pen.html",
     "https://www.lostgolfballs.com.au/srixon-q-star-tour-pen-50.html",
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-xs-yellow.html",
@@ -214,5 +215,5 @@
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html",
     "https://www.lostgolfballs.com.au/titleist-prov1x-2026-50.html"
   ],
-  "generated": "2026-12-05T03:42:25Z"
+  "generated": "2026-12-06T02:55:35Z"
 }
