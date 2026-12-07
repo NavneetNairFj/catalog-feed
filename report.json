@@ -1,7 +1,7 @@
 {
   "pages_checked": 742,
   "products": 411,
-  "rows": 504,
+  "rows": 502,
   "kinds": {
     "grouped": 1,
     "unknown": 203,
@@ -165,7 +165,7 @@
     "https://www.lostgolfballs.com.au/srixon-z-star-50-ref.html",
     "https://www.lostgolfballs.com.au/taylormade-burner-yellow-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-soft.html",
-    "https://www.lostgolfballs.com.au/titleist-avx-yellow.html",
+    "https://www.lostgolfballs.com.au/bridgestone-b-rxs.html",
     "https://www.lostgolfballs.com.au/titleist-prov1-2020.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1x-2020.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1-yellow.html",
@@ -215,5 +215,5 @@
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html",
     "https://www.lostgolfballs.com.au/titleist-prov1x-2026-50.html"
   ],
-  "generated": "2026-12-06T02:55:35Z"
+  "generated": "2026-12-07T03:03:44Z"
 }
