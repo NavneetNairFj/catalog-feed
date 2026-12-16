@@ -1,10 +1,10 @@
 {
   "pages_checked": 744,
   "products": 410,
-  "rows": 546,
+  "rows": 541,
   "kinds": {
-    "unknown": 189,
-    "bundle": 220,
+    "unknown": 191,
+    "bundle": 218,
     "simple": 1
   },
   "issues": {},
@@ -58,17 +58,16 @@
     "https://www.lostgolfballs.com.au/callaway-superhot-12.html",
     "https://www.lostgolfballs.com.au/callaway-superhot-50.html",
     "https://www.lostgolfballs.com.au/callaway-superhot-100.html",
+    "https://www.lostgolfballs.com.au/srixon-z-star.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-100.html",
     "https://www.lostgolfballs.com.au/srixon-distance.html",
     "https://www.lostgolfballs.com.au/srixon-distance-50.html",
     "https://www.lostgolfballs.com.au/srixon-distance-100.html",
-    "https://www.lostgolfballs.com.au/srixon-z-star-xv-yellow-50.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-xv-yellow-100.html",
     "https://www.lostgolfballs.com.au/100-srixon-z-star-yellow.html",
     "https://www.lostgolfballs.com.au/12-nike-rzn-platinum.html",
     "https://www.lostgolfballs.com.au/50-velocity-orange.html",
     "https://www.lostgolfballs.com.au/nike-rzn-black.html",
-    "https://www.lostgolfballs.com.au/practice-grade-golf-balls.html",
     "https://www.lostgolfballs.com.au/taylormade-penta-tp5.html",
     "https://www.lostgolfballs.com.au/refinished-bridgestone-b330-s.html",
     "https://www.lostgolfballs.com.au/50-zstar-practice-grade-b.html",
@@ -191,14 +190,17 @@
     "https://www.lostgolfballs.com.au/taylormade-tp5-12-yellow-pen.html",
     "https://www.lostgolfballs.com.au/taylormade-tp5x-12-yellow-12-pen.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-rx-ref.html",
+    "https://www.lostgolfballs.com.au/callaway-erc-soft-yellow-50.html",
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-yellow-practice.html",
     "https://www.lostgolfballs.com.au/callaway-chrome-soft-triple-track-yellow-50.html",
+    "https://www.lostgolfballs.com.au/titleist-prov1x-2022-100.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-diamond-50.html",
+    "https://www.lostgolfballs.com.au/srixon-q-star-tour-pen.html",
     "https://www.lostgolfballs.com.au/srixon-q-star-tour-pen-50.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-xs-yellow.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-x-yellow.html",
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html"
   ],
-  "generated": "2026-12-15T16:06:19Z"
+  "generated": "2026-12-16T10:23:51Z"
 }
