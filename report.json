@@ -1,10 +1,10 @@
 {
-  "pages_checked": 744,
-  "products": 410,
-  "rows": 524,
+  "pages_checked": 747,
+  "products": 413,
+  "rows": 538,
   "kinds": {
-    "unknown": 196,
-    "bundle": 213,
+    "unknown": 197,
+    "bundle": 215,
     "simple": 1
   },
   "issues": {},
@@ -162,6 +162,7 @@
     "https://www.lostgolfballs.com.au/taylormade-burner-yellow-50.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1x-2018-50.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1x-2018-100.html",
+    "https://www.lostgolfballs.com.au/bridgestone-e6-soft.html",
     "https://www.lostgolfballs.com.au/bridgestone-b-rxs.html",
     "https://www.lostgolfballs.com.au/titleist-prov1-2020.html",
     "https://www.lostgolfballs.com.au/titleist-pro-v1x-2020.html",
@@ -207,5 +208,5 @@
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html"
   ],
-  "generated": "2026-12-18T00:54:48Z"
+  "generated": "2026-12-19T00:55:49Z"
 }
