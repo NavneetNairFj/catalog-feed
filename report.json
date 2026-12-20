@@ -1,10 +1,10 @@
 {
   "pages_checked": 747,
   "products": 413,
-  "rows": 538,
+  "rows": 534,
   "kinds": {
-    "unknown": 197,
-    "bundle": 215,
+    "unknown": 198,
+    "bundle": 214,
     "simple": 1
   },
   "issues": {},
@@ -59,6 +59,7 @@
     "https://www.lostgolfballs.com.au/callaway-superhot-50.html",
     "https://www.lostgolfballs.com.au/callaway-superhot-100.html",
     "https://www.lostgolfballs.com.au/srixon-z-star.html",
+    "https://www.lostgolfballs.com.au/srixon-z-star-50.html",
     "https://www.lostgolfballs.com.au/srixon-z-star-100.html",
     "https://www.lostgolfballs.com.au/srixon-distance.html",
     "https://www.lostgolfballs.com.au/srixon-distance-50.html",
@@ -208,5 +209,5 @@
     "https://www.lostgolfballs.com.au/taylormade-tour-response-pen-50.html",
     "https://www.lostgolfballs.com.au/titleist-tour-speed-50.html"
   ],
-  "generated": "2026-12-19T00:55:49Z"
+  "generated": "2026-12-20T00:31:33Z"
 }
